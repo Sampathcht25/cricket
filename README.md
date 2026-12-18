@@ -10,7 +10,7 @@ upcoming fixtures, completed results, and available match scorecards into one El
 
 
 <p align="center">
-  <img src="public/icons/app_logo.jpg" alt="Cricket app logo" width="160">
+  <img src="public/icons/app_logo.png" alt="Cricket app logo" width="160">
 </p>
 
 ## Purpose
