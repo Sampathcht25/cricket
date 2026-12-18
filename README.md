@@ -3,6 +3,16 @@
 Cricket is a desktop app for following men's and women's international cricket. It brings live scores,
 upcoming fixtures, completed results, and available match scorecards into one Electron app.
 
+## App Preview
+
+![Cricket live scores screen](public/cricket-app-screenshot_1.png)
+![Cricket live scores screen](public/cricket-app-screenshot_2.png)
+
+
+<p align="center">
+  <img src="public/icons/app_logo.jpg" alt="Cricket app logo" width="160">
+</p>
+
 ## Purpose
 
 The goal is to make international match information easy to follow from the desktop while being honest about
