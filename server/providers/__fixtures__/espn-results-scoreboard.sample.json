@@ -1,0 +1,173 @@
+{
+  "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/cricket/1562333/scoreboard",
+  "verifiedAt": "2026-11-27",
+  "payload": {
+    "events": [
+      {
+        "id": "1562355",
+        "date": "2026-11-27T10:00Z",
+        "name": "Bangladesh A v Pakistan A",
+        "shortName": "BAN-A v PAK-A",
+        "description": "2nd Semi-Final (D/N), Asia Cup Rising Stars (50 Overs) at Doha, Nov 27 2026",
+        "season": {
+          "year": 2026,
+          "type": 1562333
+        },
+        "competitions": [
+          {
+            "id": "1562355",
+            "date": "2026-11-27T10:00Z",
+            "description": "2nd Semi-Final",
+            "venue": {
+              "id": "698949",
+              "fullName": "West End Park International Cricket Stadium, Doha",
+              "address": {
+                "city": "Doha",
+                "state": "",
+                "country": "Qatar",
+                "summary": ""
+              },
+              "capacity": 0,
+              "indoor": false
+            },
+            "class": {
+              "internationalClassId": "0",
+              "generalClassId": "5",
+              "generalClassCard": "List A",
+              "name": "List A matches",
+              "eventType": "ODI"
+            },
+            "status": {
+              "clock": 0,
+              "displayClock": "0'",
+              "period": 2,
+              "featuredAthletes": [
+                {
+                  "abbreviation": "POTM",
+                  "athlete": {
+                    "id": "1398125",
+                    "name": "Hasan Nawaz",
+                    "shortName": "",
+                    "fullName": "Hasan Nawaz",
+                    "displayName": "Hasan Nawaz",
+                    "position": "TBT",
+                    "headshot": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+                    "team": {
+                      "id": "7"
+                    },
+                    "links": [
+                      {
+                        "rel": [
+                          "playercard",
+                          "desktop"
+                        ],
+                        "href": "https://www.cricinfo.com/ci/content/player/1398125.html"
+                      }
+                    ]
+                  },
+                  "displayName": "Player Of The Match",
+                  "linescores": {
+                    "$ref": "http://new.core.espnuk.org/v2/sports/cricket/leagues/1562333/events/1562355/competitions/1562355/competitors/2938/roster/1398125/linescores"
+                  },
+                  "name": "playerOfTheMatch",
+                  "playerId": 1398125,
+                  "shortDisplayName": "POTM",
+                  "team": {
+                    "id": "2938"
+                  },
+                  "statistics": []
+                }
+              ],
+              "summary": "Pakistan A won by 5 wkts (28b rem)",
+              "type": {
+                "id": "1",
+                "description": "Result",
+                "detail": "Final",
+                "shortDetail": "Final",
+                "state": "post"
+              }
+            },
+            "competitors": [
+              {
+                "id": "668",
+                "homeAway": "home",
+                "winner": "false",
+                "score": "232/8",
+                "team": {
+                  "id": "668",
+                  "displayName": "Bangladesh A",
+                  "name": "Bangladesh A",
+                  "abbreviation": "BAN-A",
+                  "isActive": true,
+                  "countryCode": "BD"
+                },
+                "linescores": [
+                  {
+                    "period": 1,
+                    "value": 1,
+                    "displayValue": 1,
+                    "wickets": 8,
+                    "runs": 232,
+                    "overs": 50,
+                    "isBatting": true,
+                    "description": "complete",
+                    "isCurrent": 0
+                  },
+                  {
+                    "period": 2,
+                    "value": 2,
+                    "displayValue": 2,
+                    "wickets": 0,
+                    "runs": 0,
+                    "overs": 45.2,
+                    "isBatting": false,
+                    "description": "complete",
+                    "isCurrent": 1
+                  }
+                ]
+              },
+              {
+                "id": "2938",
+                "homeAway": "away",
+                "winner": "true",
+                "score": "233/5 (45.2/50 ov, target 233)",
+                "team": {
+                  "id": "2938",
+                  "displayName": "Pakistan A",
+                  "name": "Pakistan A",
+                  "abbreviation": "PAK-A",
+                  "isActive": true,
+                  "countryCode": "PK"
+                },
+                "linescores": [
+                  {
+                    "period": 1,
+                    "value": 1,
+                    "displayValue": 1,
+                    "wickets": 0,
+                    "runs": 0,
+                    "overs": 50,
+                    "isBatting": false,
+                    "description": "complete",
+                    "isCurrent": 0
+                  },
+                  {
+                    "period": 2,
+                    "value": 2,
+                    "displayValue": 2,
+                    "wickets": 5,
+                    "runs": 233,
+                    "overs": 45.2,
+                    "isBatting": true,
+                    "description": "complete",
+                    "isCurrent": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

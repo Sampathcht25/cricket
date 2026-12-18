@@ -1,0 +1,83 @@
+{
+  "name": "cricket",
+  "version": "0.1.0",
+  "private": true,
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "concurrently --kill-others-on-fail \"npm:dev:server\" \"npm:dev:web\" \"npm:dev:electron\"",
+    "dev:server": "tsx watch server/index.ts",
+    "dev:web": "vite",
+    "dev:electron": "wait-on tcp:5173 tcp:4000 && tsc -p electron && node scripts/run-electron-dev.mjs",
+    "test:providers": "vitest run server/providers/espn.test.ts server/providers/chain.test.ts server/providers/http.test.ts",
+    "test:server": "node --import tsx --test server/providers/cricapi.test.ts server/poller.test.ts",
+    "test:client": "node --import tsx --test src/lib/appSlice.test.ts src/lib/teamIdentity.test.ts src/lib/countryFlag.test.ts",
+    "test": "npm run test:providers && npm run test:server && npm run test:client",
+    "build": "vite build && tsc -p electron",
+    "dist:mac": "swift scripts/generate-icons.swift && npm run build && electron-builder --mac dmg --arm64 --x64",
+    "dist:win": "npm run build && electron-builder --win nsis"
+  },
+  "build": {
+    "appId": "com.example.cricket",
+    "productName": "Cricket",
+    "files": [
+      "dist/**",
+      "dist-electron/**",
+      "dist-server/**"
+    ],
+    "extraResources": [
+      {
+        "from": "build/icons/cricket.png",
+        "to": "icons/cricket.png"
+      }
+    ],
+    "mac": {
+      "category": "public.app-category.sports",
+      "icon": "build/icons/cricket.icns",
+      "extendInfo": {
+        "CFBundleDisplayName": "Cricket",
+        "CFBundleName": "Cricket"
+      },
+      "target": "dmg"
+    },
+    "win": {
+      "icon": "build/icons/cricket.ico",
+      "target": "nsis"
+    },
+    "linux": {
+      "icon": "build/icons/cricket.png",
+      "category": "Game"
+    }
+  },
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.15.0",
+    "axios": "^1.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "express-rate-limit": "^7.4.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-redux": "^9.3.1"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^4.3.2",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.0.1",
+    "electron": "^45.5.0",
+    "electron-builder": "^25.1.7",
+    "postcss": "^8.4.47",
+    "tailwindcss": "^3.4.13",
+    "tsx": "^4.19.1",
+    "typescript": "^5.6.2",
+    "vite": "^5.4.8",
+    "vitest": "^3.2.7",
+    "wait-on": "^8.0.1"
+  },
+  "allowScripts": {
+    "electron@45.5.0": true
+  }
+}

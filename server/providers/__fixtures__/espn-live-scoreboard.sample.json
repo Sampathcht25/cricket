@@ -1,0 +1,116 @@
+{
+  "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/cricket/24469/scoreboard",
+  "verifiedAt": "2026-11-27",
+  "payload": {
+    "events": [
+      {
+        "id": "1539443",
+        "date": "2026-11-26T22:00Z",
+        "name": "New Zealand v India",
+        "shortName": "NZ v IND",
+        "description": "2nd Test, India tour of New Zealand at Christchurch, Nov 27-Dec 1 2026",
+        "season": {
+          "year": 2026,
+          "type": 24469
+        },
+        "competitions": [
+          {
+            "id": "1539443",
+            "date": "2026-11-26T22:00Z",
+            "description": "2nd Test",
+            "venue": {
+              "id": "58810",
+              "fullName": "Hagley Oval, Christchurch",
+              "address": {
+                "city": "Christchurch",
+                "state": "",
+                "country": "New Zealand",
+                "summary": ""
+              },
+              "capacity": 18000,
+              "indoor": false
+            },
+            "class": {
+              "internationalClassId": "1",
+              "generalClassId": "4",
+              "generalClassCard": "Test",
+              "name": "Test matches",
+              "eventType": "Test"
+            },
+            "status": {
+              "clock": 0,
+              "displayClock": "0'",
+              "period": 1,
+              "session": "Day 1",
+              "featuredAthletes": [],
+              "summary": "India won toss & fielded",
+              "type": {
+                "id": "112",
+                "description": "Stumps",
+                "detail": "Live",
+                "shortDetail": "Live",
+                "state": "in"
+              }
+            },
+            "competitors": [
+              {
+                "id": "5",
+                "homeAway": "home",
+                "winner": "false",
+                "score": "246/5 (85 ov)",
+                "team": {
+                  "id": "5",
+                  "displayName": "New Zealand",
+                  "name": "New Zealand",
+                  "abbreviation": "NZ",
+                  "isActive": true,
+                  "countryCode": "NZ"
+                },
+                "linescores": [
+                  {
+                    "period": 1,
+                    "value": 1,
+                    "displayValue": 1,
+                    "wickets": 5,
+                    "runs": 246,
+                    "overs": 85,
+                    "isBatting": true,
+                    "description": "",
+                    "isCurrent": 1
+                  }
+                ]
+              },
+              {
+                "id": "6",
+                "homeAway": "away",
+                "winner": "false",
+                "score": "",
+                "team": {
+                  "id": "6",
+                  "displayName": "India",
+                  "name": "India",
+                  "abbreviation": "IND",
+                  "isActive": true,
+                  "countryCode": "IN"
+                },
+                "linescores": [
+                  {
+                    "period": 1,
+                    "value": 1,
+                    "displayValue": 1,
+                    "wickets": 0,
+                    "runs": 0,
+                    "overs": 85,
+                    "isBatting": false,
+                    "description": "",
+                    "isCurrent": 1
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

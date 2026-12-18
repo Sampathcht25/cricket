@@ -1,0 +1,145 @@
+{
+  "sourceUrl": "https://site.web.api.espn.com/apis/personalized/v2/scoreboard/header?sport=cricket",
+  "verifiedAt": "2026-11-27",
+  "payload": {
+    "sports": [
+      {
+        "id": "200",
+        "leagues": [
+          {
+            "id": "24469",
+            "name": "India tour of New Zealand 2026/27",
+            "events": [
+              {
+                "id": "1539443",
+                "date": "2026-11-26T22:00:00Z",
+                "endDate": "2026-12-01T23:59:00Z",
+                "name": "New Zealand v India",
+                "summary": "Stumps",
+                "status": "in",
+                "period": 1,
+                "clock": "0'",
+                "competitors": [
+                  {
+                    "id": "5",
+                    "displayName": "New Zealand",
+                    "name": "NZ",
+                    "abbreviation": "NZ",
+                    "isNational": true,
+                    "score": "246/5 (85 ov)",
+                    "winner": false
+                  },
+                  {
+                    "id": "6",
+                    "displayName": "India",
+                    "name": "IND",
+                    "abbreviation": "IND",
+                    "isNational": true,
+                    "score": "",
+                    "winner": false
+                  }
+                ],
+                "class": {
+                  "internationalClassId": "1",
+                  "generalClassId": "4",
+                  "generalClassCard": "Test",
+                  "name": "Test matches",
+                  "eventType": "Test"
+                },
+                "location": "Hagley Oval, Christchurch",
+                "description": "2nd Test, India tour of New Zealand at Christchurch, Nov 27-Dec 1 2026",
+                "season": 2026
+              }
+            ]
+          },
+          {
+            "id": "21284",
+            "name": "Women's Big Bash League",
+            "events": [
+              {
+                "id": "1543980",
+                "date": "2026-11-28T04:40:00Z",
+                "endDate": "2026-11-28T23:59:00Z",
+                "name": "Melbourne Renegades Women v Melbourne Stars Women",
+                "summary": "Scheduled",
+                "status": "pre",
+                "period": 0,
+                "clock": "0'",
+                "competitors": [
+                  {
+                    "id": "896407",
+                    "displayName": "Melbourne Renegades Women",
+                    "name": "MR-W",
+                    "abbreviation": "MR-W",
+                    "isNational": false,
+                    "score": "",
+                    "winner": false
+                  },
+                  {
+                    "id": "896399",
+                    "displayName": "Melbourne Stars Women",
+                    "name": "MS-W",
+                    "abbreviation": "MS-W",
+                    "isNational": false,
+                    "score": "",
+                    "winner": false
+                  }
+                ],
+                "class": {
+                  "internationalClassId": "0",
+                  "generalClassId": "17",
+                  "generalClassCard": "Women's T20",
+                  "name": "",
+                  "eventType": ""
+                },
+                "location": "Junction Oval, Melbourne",
+                "description": "37th Match, Women's Big Bash League at Melbourne, Nov 28 2026",
+                "season": 2026
+              },
+              {
+                "id": "1543981",
+                "date": "2026-11-28T08:10:00Z",
+                "endDate": "2026-11-28T23:59:00Z",
+                "name": "Sydney Thunder Women v Sydney Sixers Women",
+                "summary": "Scheduled",
+                "status": "pre",
+                "period": 0,
+                "clock": "0'",
+                "competitors": [
+                  {
+                    "id": "896401",
+                    "displayName": "Sydney Thunder Women",
+                    "name": "ST-W",
+                    "abbreviation": "ST-W",
+                    "isNational": false,
+                    "score": "",
+                    "winner": false
+                  },
+                  {
+                    "id": "896403",
+                    "displayName": "Sydney Sixers Women",
+                    "name": "SS-W",
+                    "abbreviation": "SS-W",
+                    "isNational": false,
+                    "score": "",
+                    "winner": false
+                  }
+                ],
+                "class": {
+                  "internationalClassId": "0",
+                  "generalClassId": "17",
+                  "generalClassCard": "Women's T20",
+                  "name": "",
+                  "eventType": ""
+                },
+                "location": "Drummoyne Oval, Sydney",
+                "description": "38th Match (N), Women's Big Bash League at Sydney, Nov 28 2026",
+                "season": 2026
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

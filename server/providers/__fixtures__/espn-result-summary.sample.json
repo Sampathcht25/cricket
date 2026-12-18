@@ -1,0 +1,379 @@
+{
+  "sourceUrl": "https://site.web.api.espn.com/apis/site/v2/sports/cricket/1562333/summary?event=1562355",
+  "verifiedAt": "2026-11-27",
+  "payload": {
+    "header": {
+      "id": "1562355",
+      "name": "Bangladesh A v Pakistan A",
+      "description": "2nd Semi-Final (D/N), Asia Cup Rising Stars (50 Overs) at Doha, Nov 27 2026",
+      "season": {
+        "year": 2026,
+        "slug": "asia-cup-rising-stars-50-overs",
+        "current": true,
+        "type": 1562333
+      },
+      "competitions": [
+        {
+          "id": "1562355",
+          "date": "2026-11-27T10:00Z",
+          "description": "2nd Semi-Final",
+          "class": {
+            "internationalClassId": "0",
+            "generalClassId": "5",
+            "generalClassCard": "List A",
+            "name": "List A matches",
+            "eventType": "ODI"
+          },
+          "status": {
+            "displayClock": "0'",
+            "presentLocalTime": "",
+            "period": 2,
+            "featuredAthletes": [
+              {
+                "athlete": {
+                  "id": "1398125",
+                  "guid": "17102c3e-78e1-3aea-9810-eaa5024130a6",
+                  "uid": "s:200~a:1398125",
+                  "name": "Hasan Nawaz",
+                  "shortName": "",
+                  "fullName": "Hasan Nawaz",
+                  "displayName": "Hasan Nawaz",
+                  "headshot": {
+                    "href": "https://a.espncdn.com/i/headshots/cricket/players/default-player-logo-500.png",
+                    "rel": [
+                      "full",
+                      "default"
+                    ]
+                  },
+                  "links": [
+                    {
+                      "language": "en",
+                      "rel": [
+                        "playercard",
+                        "desktop"
+                      ],
+                      "href": "https://www.cricinfo.com/ci/content/player/1398125.html",
+                      "text": "Player Card",
+                      "shortText": "Player Card"
+                    }
+                  ]
+                },
+                "displayName": "Player Of The Match",
+                "name": "playerOfTheMatch",
+                "playerId": 1398125,
+                "team": {
+                  "id": "2938",
+                  "name": "Pakistan A",
+                  "nickname": "Pakistan A",
+                  "logos": [
+                    {
+                      "href": "https://a.espncdn.com/i/teamlogos/cricket/500/2938.png",
+                      "rel": [
+                        "full",
+                        "default"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ],
+            "summary": "Pakistan A won by 5 wkts (28b rem)",
+            "type": {
+              "id": "1",
+              "description": "Result",
+              "detail": "Final",
+              "shortDetail": "Final",
+              "state": "post"
+            },
+            "displayPeriod": "2nd"
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "winner": "false",
+              "score": "232/8",
+              "team": {
+                "displayName": "Bangladesh A",
+                "abbreviation": "BAN-A"
+              }
+            },
+            {
+              "homeAway": "away",
+              "winner": "true",
+              "score": "233/5 (45.2/50 ov, target 233)",
+              "team": {
+                "displayName": "Pakistan A",
+                "abbreviation": "PAK-A"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "matchcards": [
+      {
+        "extras": "(b 1, lb 2, w 6)",
+        "total": "(5 wkts; 45.2 ovs)",
+        "runs": "233",
+        "typeID": "11",
+        "inningsNumber": "2",
+        "teamName": "Pakistan A",
+        "headline": "Batting",
+        "playerDetails": [
+          {
+            "playerID": "1339105",
+            "playerName": "Shamyl Hussain",
+            "dismissal": "caught",
+            "runs": "14",
+            "ballsFaced": "16",
+            "fours": "1",
+            "sixes": "1",
+            "href": "http://www.cricinfo.com/ci/content/player/1339105.html"
+          },
+          {
+            "playerID": "1244154",
+            "playerName": "Maaz Sadaqat",
+            "dismissal": "caught",
+            "runs": "6",
+            "ballsFaced": "5",
+            "fours": "1",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/1244154.html"
+          },
+          {
+            "playerID": "1339134",
+            "playerName": "Shahzaib Khan",
+            "dismissal": "caught",
+            "runs": "50",
+            "ballsFaced": "85",
+            "fours": "3",
+            "sixes": "1",
+            "href": "http://www.cricinfo.com/ci/content/player/1339134.html"
+          },
+          {
+            "playerID": "1398125",
+            "playerName": "Hasan Nawaz",
+            "dismissal": "lbw",
+            "runs": "62",
+            "ballsFaced": "91",
+            "fours": "3",
+            "sixes": "3",
+            "href": "http://www.cricinfo.com/ci/content/player/1398125.html"
+          },
+          {
+            "playerID": "1073106",
+            "playerName": "Abdul Samad",
+            "dismissal": "caught",
+            "runs": "44",
+            "ballsFaced": "33",
+            "fours": "2",
+            "sixes": "4",
+            "href": "http://www.cricinfo.com/ci/content/player/1073106.html"
+          },
+          {
+            "playerID": "1339086",
+            "playerName": "Farhan Yousaf",
+            "dismissal": "not out",
+            "runs": "46",
+            "ballsFaced": "39",
+            "fours": "4",
+            "sixes": "2",
+            "href": "http://www.cricinfo.com/ci/content/player/1339086.html"
+          },
+          {
+            "playerID": "1092313",
+            "playerName": "Rohail Nazir",
+            "dismissal": "not out",
+            "runs": "2",
+            "ballsFaced": "3",
+            "fours": "0",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/1092313.html"
+          },
+          {
+            "playerID": "916727",
+            "playerName": "Mohammad Imran (1)",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/916727.html"
+          },
+          {
+            "playerID": "1249564",
+            "playerName": "Ahmed Daniyal",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/1249564.html"
+          },
+          {
+            "playerID": "1329697",
+            "playerName": "Sufyan Moqim",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/1329697.html"
+          },
+          {
+            "playerID": "1339138",
+            "playerName": "Ali Raza",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/1339138.html"
+          }
+        ]
+      },
+      {
+        "headline": "Bowling",
+        "typeID": "12",
+        "inningsNumber": "2",
+        "teamName": "Bangladesh A",
+        "playerDetails": [
+          {
+            "playerID": "1503072",
+            "playerName": "Md Rubel",
+            "overs": "10.0",
+            "maidens": "1",
+            "conceded": "33",
+            "wickets": "1",
+            "economyRate": "3.3",
+            "href": "http://www.cricinfo.com/ci/content/player/1503072.html",
+            "nbw": ""
+          },
+          {
+            "playerID": "1276980",
+            "playerName": "R Mondol",
+            "overs": "9.0",
+            "maidens": "1",
+            "conceded": "52",
+            "wickets": "2",
+            "economyRate": "5.77",
+            "href": "http://www.cricinfo.com/ci/content/player/1276980.html",
+            "nbw": "(1w)"
+          },
+          {
+            "playerID": "1343910",
+            "playerName": "Iqbal Hossain Emon",
+            "overs": "9.2",
+            "maidens": "0",
+            "conceded": "51",
+            "wickets": "0",
+            "economyRate": "5.46",
+            "href": "http://www.cricinfo.com/ci/content/player/1343910.html",
+            "nbw": "(3w)"
+          },
+          {
+            "playerID": "1012131",
+            "playerName": "Rakibul Hasan",
+            "overs": "10.0",
+            "maidens": "0",
+            "conceded": "58",
+            "wickets": "2",
+            "economyRate": "5.8",
+            "href": "http://www.cricinfo.com/ci/content/player/1012131.html",
+            "nbw": ""
+          },
+          {
+            "playerID": "989749",
+            "playerName": "SM Meherob",
+            "overs": "4.0",
+            "maidens": "0",
+            "conceded": "24",
+            "wickets": "0",
+            "economyRate": "6",
+            "href": "http://www.cricinfo.com/ci/content/player/989749.html",
+            "nbw": ""
+          },
+          {
+            "playerID": "821749",
+            "playerName": "Saif Hassan",
+            "overs": "3.0",
+            "maidens": "0",
+            "conceded": "12",
+            "wickets": "0",
+            "economyRate": "4",
+            "href": "http://www.cricinfo.com/ci/content/player/821749.html",
+            "nbw": "(1w)"
+          }
+        ]
+      },
+      {
+        "headline": "Partnerships",
+        "typeID": "13",
+        "inningsNumber": "2",
+        "teamName": "Pakistan A",
+        "playerDetails": [
+          {
+            "partnershipRuns": "20",
+            "partnershipOvers": "3.1",
+            "fowType": "",
+            "partnershipWicketName": "1st",
+            "player2Name": "Shamyl Hussain",
+            "player2Runs": "14",
+            "player1Name": "Maaz Sadaqat",
+            "player1Runs": "6"
+          },
+          {
+            "partnershipRuns": "1",
+            "partnershipOvers": "0.3",
+            "fowType": "",
+            "partnershipWicketName": "2nd",
+            "player2Name": "Shahzaib Khan",
+            "player2Runs": "1",
+            "player1Name": "Shamyl Hussain",
+            "player1Runs": "0"
+          },
+          {
+            "partnershipRuns": "110",
+            "partnershipOvers": "27.2",
+            "fowType": "",
+            "partnershipWicketName": "3rd",
+            "player2Name": "Hasan Nawaz",
+            "player2Runs": "62",
+            "player1Name": "Shahzaib Khan",
+            "player1Runs": "42"
+          },
+          {
+            "partnershipRuns": "19",
+            "partnershipOvers": "3.3",
+            "fowType": "",
+            "partnershipWicketName": "4th",
+            "player2Name": "Shahzaib Khan",
+            "player2Runs": "7",
+            "player1Name": "Abdul Samad",
+            "player1Runs": "11"
+          },
+          {
+            "partnershipRuns": "74",
+            "partnershipOvers": "9.2",
+            "fowType": "",
+            "partnershipWicketName": "5th",
+            "player2Name": "Farhan Yousaf",
+            "player2Runs": "39",
+            "player1Name": "Abdul Samad",
+            "player1Runs": "33"
+          },
+          {
+            "partnershipRuns": "9",
+            "partnershipOvers": "1.3",
+            "fowType": "*",
+            "partnershipWicketName": "6th",
+            "player2Name": "Farhan Yousaf",
+            "player2Runs": "7",
+            "player1Name": "Rohail Nazir",
+            "player1Runs": "2"
+          }
+        ]
+      }
+    ]
+  }
+}

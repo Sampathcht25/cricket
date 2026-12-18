@@ -1,0 +1,321 @@
+{
+  "sourceUrl": "https://site.web.api.espn.com/apis/site/v2/sports/cricket/24469/summary?event=1539443",
+  "verifiedAt": "2026-11-27",
+  "payload": {
+    "header": {
+      "id": "1539443",
+      "name": "New Zealand v India",
+      "description": "2nd Test, India tour of New Zealand at Christchurch, Nov 27-Dec 1 2026",
+      "season": {
+        "year": 2026,
+        "current": true,
+        "type": 24469
+      },
+      "competitions": [
+        {
+          "id": "1539443",
+          "date": "2026-11-26T22:00Z",
+          "description": "2nd Test",
+          "class": {
+            "internationalClassId": "1",
+            "generalClassId": "4",
+            "generalClassCard": "Test",
+            "name": "Test matches",
+            "eventType": "Test"
+          },
+          "status": {
+            "displayClock": "0'",
+            "presentLocalTime": "10:52",
+            "period": 1,
+            "session": "Day 1",
+            "battingTeamId": 5,
+            "summary": "India won toss & fielded",
+            "type": {
+              "id": "112",
+              "description": "Stumps",
+              "detail": "Live",
+              "shortDetail": "Live",
+              "state": "in",
+              "statusPrimary": "Live"
+            },
+            "displayPeriod": "1st"
+          },
+          "competitors": [
+            {
+              "homeAway": "home",
+              "winner": false,
+              "score": "246/5 (85 ov)",
+              "team": {
+                "displayName": "New Zealand",
+                "abbreviation": "NZ"
+              }
+            },
+            {
+              "homeAway": "away",
+              "winner": false,
+              "score": "",
+              "team": {
+                "displayName": "India",
+                "abbreviation": "IND"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "matchcards": [
+      {
+        "extras": "(b 8, lb 5, nb 7)",
+        "total": "(5 wkts; 85 ovs)",
+        "runs": "246",
+        "typeID": "11",
+        "inningsNumber": "1",
+        "teamName": "New Zealand",
+        "headline": "Batting",
+        "playerDetails": [
+          {
+            "playerID": "388802",
+            "playerName": "TWM Latham",
+            "dismissal": "caught wk",
+            "runs": "59",
+            "ballsFaced": "128",
+            "fours": "6",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/388802.html"
+          },
+          {
+            "playerID": "379140",
+            "playerName": "DP Conway",
+            "dismissal": "lbw",
+            "runs": "31",
+            "ballsFaced": "79",
+            "fours": "4",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/379140.html"
+          },
+          {
+            "playerID": "539511",
+            "playerName": "HM Nicholls",
+            "dismissal": "caught",
+            "runs": "16",
+            "ballsFaced": "46",
+            "fours": "1",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/539511.html"
+          },
+          {
+            "playerID": "959767",
+            "playerName": "R Ravindra",
+            "dismissal": "caught wk",
+            "runs": "0",
+            "ballsFaced": "9",
+            "fours": "0",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/959767.html"
+          },
+          {
+            "playerID": "381743",
+            "playerName": "DJ Mitchell",
+            "dismissal": "caught",
+            "runs": "31",
+            "ballsFaced": "74",
+            "fours": "4",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/381743.html"
+          },
+          {
+            "playerID": "440516",
+            "playerName": "TA Blundell",
+            "dismissal": "not out",
+            "runs": "53",
+            "ballsFaced": "117",
+            "fours": "6",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/440516.html"
+          },
+          {
+            "playerID": "823509",
+            "playerName": "GD Phillips",
+            "dismissal": "not out",
+            "runs": "36",
+            "ballsFaced": "64",
+            "fours": "5",
+            "sixes": "0",
+            "href": "http://www.cricinfo.com/ci/content/player/823509.html"
+          },
+          {
+            "playerID": "959771",
+            "playerName": "NG Smith",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/959771.html"
+          },
+          {
+            "playerID": "625960",
+            "playerName": "KA Jamieson",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/625960.html"
+          },
+          {
+            "playerID": "506612",
+            "playerName": "MJ Henry",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/506612.html"
+          },
+          {
+            "playerID": "547766",
+            "playerName": "JA Duffy",
+            "dismissal": "",
+            "runs": "",
+            "ballsFaced": "",
+            "fours": "",
+            "sixes": "",
+            "href": "http://www.cricinfo.com/ci/content/player/547766.html"
+          }
+        ]
+      },
+      {
+        "headline": "Bowling",
+        "typeID": "12",
+        "inningsNumber": "1",
+        "teamName": "India",
+        "playerDetails": [
+          {
+            "playerID": "625383",
+            "playerName": "JJ Bumrah",
+            "overs": "19.0",
+            "maidens": "4",
+            "conceded": "37",
+            "wickets": "0",
+            "economyRate": "1.94",
+            "href": "http://www.cricinfo.com/ci/content/player/625383.html",
+            "nbw": ""
+          },
+          {
+            "playerID": "1175428",
+            "playerName": "A Kamboj",
+            "overs": "17.0",
+            "maidens": "5",
+            "conceded": "56",
+            "wickets": "1",
+            "economyRate": "3.29",
+            "href": "http://www.cricinfo.com/ci/content/player/1175428.html",
+            "nbw": ""
+          },
+          {
+            "playerID": "1176959",
+            "playerName": "Akash Deep",
+            "overs": "21.0",
+            "maidens": "6",
+            "conceded": "52",
+            "wickets": "2",
+            "economyRate": "2.47",
+            "href": "http://www.cricinfo.com/ci/content/player/1176959.html",
+            "nbw": ""
+          },
+          {
+            "playerID": "1287033",
+            "playerName": "Gurnoor Brar",
+            "overs": "19.0",
+            "maidens": "4",
+            "conceded": "52",
+            "wickets": "1",
+            "economyRate": "2.73",
+            "href": "http://www.cricinfo.com/ci/content/player/1287033.html",
+            "nbw": "(7nb)"
+          },
+          {
+            "playerID": "719715",
+            "playerName": "Washington Sundar",
+            "overs": "9.0",
+            "maidens": "1",
+            "conceded": "36",
+            "wickets": "1",
+            "economyRate": "4",
+            "href": "http://www.cricinfo.com/ci/content/player/719715.html",
+            "nbw": ""
+          }
+        ]
+      },
+      {
+        "headline": "Partnerships",
+        "typeID": "13",
+        "inningsNumber": "1",
+        "teamName": "New Zealand",
+        "playerDetails": [
+          {
+            "partnershipRuns": "77",
+            "partnershipOvers": "26.0",
+            "fowType": "",
+            "partnershipWicketName": "1st",
+            "player2Name": "TWM Latham",
+            "player2Runs": "42",
+            "player1Name": "DP Conway",
+            "player1Runs": "31"
+          },
+          {
+            "partnershipRuns": "33",
+            "partnershipOvers": "15.3",
+            "fowType": "",
+            "partnershipWicketName": "2nd",
+            "player2Name": "HM Nicholls",
+            "player2Runs": "16",
+            "player1Name": "TWM Latham",
+            "player1Runs": "17"
+          },
+          {
+            "partnershipRuns": "0",
+            "partnershipOvers": "0.4",
+            "fowType": "",
+            "partnershipWicketName": "3rd",
+            "player2Name": "R Ravindra",
+            "player2Runs": "0",
+            "player1Name": "HM Nicholls",
+            "player1Runs": "0"
+          },
+          {
+            "partnershipRuns": "0",
+            "partnershipOvers": "1.5",
+            "fowType": "",
+            "partnershipWicketName": "4th",
+            "player2Name": "R Ravindra",
+            "player2Runs": "0",
+            "player1Name": "DJ Mitchell",
+            "player1Runs": "0"
+          },
+          {
+            "partnershipRuns": "74",
+            "partnershipOvers": "20.4",
+            "fowType": "",
+            "partnershipWicketName": "5th",
+            "player2Name": "TA Blundell",
+            "player2Runs": "31",
+            "player1Name": "DJ Mitchell",
+            "player1Runs": "31"
+          },
+          {
+            "partnershipRuns": "62",
+            "partnershipOvers": "20.2",
+            "fowType": "*",
+            "partnershipWicketName": "6th",
+            "player2Name": "GD Phillips",
+            "player2Runs": "36",
+            "player1Name": "TA Blundell",
+            "player1Runs": "22"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/cricket/21284/scoreboard",
+  "verifiedAt": "2026-11-27",
+  "payload": {
+    "events": [
+      {
+        "id": "1543980",
+        "date": "2026-11-28T04:40Z",
+        "name": "Melbourne Renegades Women v Melbourne Stars Women",
+        "shortName": "MR-W v MS-W",
+        "description": "37th Match, Women's Big Bash League at Melbourne, Nov 28 2026",
+        "season": {
+          "year": 2026,
+          "type": 21284
+        },
+        "competitions": [
+          {
+            "id": "1543980",
+            "date": "2026-11-28T04:40Z",
+            "description": "37th Match",
+            "venue": {
+              "id": "56439",
+              "fullName": "Junction Oval, Melbourne",
+              "address": {
+                "city": "Melbourne",
+                "state": "",
+                "country": "Australia",
+                "summary": ""
+              },
+              "capacity": 8000,
+              "indoor": false
+            },
+            "class": {
+              "internationalClassId": "0",
+              "generalClassId": "17",
+              "generalClassCard": "Women's T20",
+              "name": "",
+              "eventType": ""
+            },
+            "status": {
+              "clock": 0,
+              "displayClock": "0'",
+              "period": 0,
+              "featuredAthletes": [],
+              "summary": "Starts at 15:40 local time",
+              "type": {
+                "id": "0",
+                "description": "Scheduled",
+                "detail": "Scheduled",
+                "shortDetail": "Scheduled",
+                "state": "pre"
+              }
+            },
+            "competitors": [
+              {
+                "id": "896407",
+                "homeAway": "home",
+                "winner": "false",
+                "score": "",
+                "team": {
+                  "id": "896407",
+                  "displayName": "Melbourne Renegades Women",
+                  "name": "Melbourne Renegades Women",
+                  "abbreviation": "MR-W",
+                  "isActive": true,
+                  "countryCode": "AU"
+                },
+                "linescores": []
+              },
+              {
+                "id": "896399",
+                "homeAway": "away",
+                "winner": "false",
+                "score": "",
+                "team": {
+                  "id": "896399",
+                  "displayName": "Melbourne Stars Women",
+                  "name": "Melbourne Stars Women",
+                  "abbreviation": "MS-W",
+                  "isActive": true,
+                  "countryCode": "AU"
+                },
+                "linescores": []
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
